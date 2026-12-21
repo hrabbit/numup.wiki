@@ -1,0 +1,1 @@
+NumUp • Licensed under [GPLv3](https://github.com/hrabbit/numup/blob/main/LICENSE.md) • Auto-generated from repository documentation
