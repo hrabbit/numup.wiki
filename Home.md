@@ -12,6 +12,7 @@
 - **[Balance Simulation Results](Balance-Simulation-Results)** — Monte Carlo data across 2–6 players (layouts, hand sizes, catch-up replacement, mixed adult/child parity, and team modes).
 - **[Printable Card Decks](Printable-Card-Decks)** — Download and print the guillotine-ready A4 card decks (Compact 4-page & Standard playing-card size).
 - **[Online Multiplayer Web UI](Online-Multiplayer-Web-UI)** — Run the zero-dependency multiplayer web game with AI opponents and drag-and-drop card play.
+- **[Mobile & Desktop App (Flutter)](Mobile-and-Desktop-App)** — Native Android, iOS, macOS, Windows, and Linux app with LAN multiplayer, QR join, AI bots, and automated 5-platform GitHub Actions builds.
 
 ## Quickstart
 ```bash
