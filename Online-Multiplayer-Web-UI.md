@@ -2,6 +2,21 @@
 
 NumUp includes a zero-dependency Python multiplayer web server (`ThreadingHTTPServer` + Server-Sent Events + SQLite) with a responsive drag-and-drop tabletop interface.
 
+## Screenshots
+
+### Tabletop Play (Equation Builder, Live Total & Scoreboard)
+![NumUp Web UI — Active Tabletop Play](https://raw.githubusercontent.com/hrabbit/numup/main/reports/assets/screenshots/web_active_play.png)
+
+### Room Creation & Open Tables Dashboard
+![NumUp Web UI — Create & Join Rooms Dashboard](https://raw.githubusercontent.com/hrabbit/numup/main/reports/assets/screenshots/web_dashboard.png)
+
+<details>
+<summary>Sign-In & Registration Screen</summary>
+
+![NumUp Web UI — Sign-In & Registration](https://raw.githubusercontent.com/hrabbit/numup/main/reports/assets/screenshots/web_login.png)
+
+</details>
+
 ## Launch Locally
 ```bash
 python3 -m web.server --port 8080
