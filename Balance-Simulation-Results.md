@@ -18,7 +18,7 @@ NumUp's ruleset was calibrated using a Monte Carlo **BODMAS / PEMDAS** simulatio
 ## 1. 2–6 Player Scaling (Mid-Range Layouts, 4N/2O, 3/1 → 15)
 
 
-| Configuration | Rounds | Exact-Hit % | |Target| p50 / p95 | Lead Changes | Reshuffles |
+| Configuration | Rounds | Exact-Hit % | Abs. Target (p50 / p95) | Lead Changes | Reshuffles |
 | --- | --- | --- | --- | --- | --- |
 | **N_OP_N_OP_N (2p)** | 7.7 ± 1.5 | 75.2% | 7 / 42 | 0.83 | 0.5 |
 | **N_OP_N_OP_N (3p)** | 7.7 ± 1.2 | 86.2% | 7 / 35 | 0.86 | 1.7 |
@@ -40,7 +40,7 @@ NumUp's ruleset was calibrated using a Monte Carlo **BODMAS / PEMDAS** simulatio
 ## 2. Hand Size Split on `NN_OP_N` (4p)
 
 
-| Configuration | Rounds | Exact-Hit % | |Target| p50 / p95 | Lead Changes | Reshuffles |
+| Configuration | Rounds | Exact-Hit % | Abs. Target (p50 / p95) | Lead Changes | Reshuffles |
 | --- | --- | --- | --- | --- | --- |
 | **3N / 2O** | 16.8 ± 3.5 | 42.1% | 32 / 189 | 1.80 | 6.8 |
 | **4N / 1O** | 14.3 ± 3.4 | 56.1% | 35 / 168 | 2.26 | 5.6 |
@@ -51,7 +51,7 @@ NumUp's ruleset was calibrated using a Monte Carlo **BODMAS / PEMDAS** simulatio
 ## 3. Replacement Order & Scaling (6p, `NN_OP_N`)
 
 
-| Configuration | Rounds | Exact-Hit % | |Target| p50 / p95 | Lead Changes | Reshuffles |
+| Configuration | Rounds | Exact-Hit % | Abs. Target (p50 / p95) | Lead Changes | Reshuffles |
 | --- | --- | --- | --- | --- | --- |
 | **3N/2O loser_last/fixed** | 17.9 ± 5.1 | 54.1% | 29 / 132 | 2.86 | 13.1 |
 | **3N/2O loser_last/scaled** | 16.5 ± 4.2 | 55.9% | 24 / 97 | 2.23 | 11.6 |
@@ -66,7 +66,7 @@ NumUp's ruleset was calibrated using a Monte Carlo **BODMAS / PEMDAS** simulatio
 ## 4. Mixed-Skill Families (Optimal Adults vs. Casual/Kid 1-Op)
 
 
-| Configuration | Rounds | Exact-Hit % | |Target| p50 / p95 | Lead Changes | Reshuffles | Adult Win % |
+| Configuration | Rounds | Exact-Hit % | Abs. Target (p50 / p95) | Lead Changes | Reshuffles | Adult Win % |
 | --- | --- | --- | --- | --- | --- | --- |
 | **optimal (2p)** | 10.0 ± 1.9 | 59.8% | 42 / 207 | 1.00 | 1.4 | 45.7% |
 | **optimal (4p)** | 9.9 ± 1.9 | 74.6% | 42 / 260 | 1.29 | 4.3 | 42.9% |
@@ -82,7 +82,7 @@ NumUp's ruleset was calibrated using a Monte Carlo **BODMAS / PEMDAS** simulatio
 ## 5. Team Play Modes (`NN_OP_N`, 4N/2O)
 
 
-| Configuration | Rounds | Exact-Hit % | |Target| p50 / p95 | Lead Changes | Reshuffles |
+| Configuration | Rounds | Exact-Hit % | Abs. Target (p50 / p95) | Lead Changes | Reshuffles |
 | --- | --- | --- | --- | --- | --- |
 | **shared_best (2v2, tgt=15)** | 7.7 ± 1.4 | 73.1% | 43 / 260 | 0.74 | 3.2 |
 | **shared_best (2v2v2, tgt=15)** | 7.1 ± 1.4 | 86.3% | 41 / 245 | 0.63 | 5.5 |
@@ -98,7 +98,7 @@ NumUp's ruleset was calibrated using a Monte Carlo **BODMAS / PEMDAS** simulatio
 ## Baseline (v1) Layout Comparison (5N/3O)
 
 
-| Configuration | Rounds | Exact-Hit % | |Target| p50 / p95 | Lead Changes | Reshuffles |
+| Configuration | Rounds | Exact-Hit % | Abs. Target (p50 / p95) | Lead Changes | Reshuffles |
 | --- | --- | --- | --- | --- | --- |
 | **N_OP_N (2p)** | 5.5 ± 0.8 | 95.7% | 6 / 20 | 0.13 | 0.0 |
 | **N_OP_N (4p)** | 5.1 ± 0.3 | 100.0% | 5 / 32 | 0.00 | 2.1 |
